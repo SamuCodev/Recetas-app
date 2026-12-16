@@ -17,3 +17,4 @@ class recetaCreate(BaseModel):
 
 class recetaResponse(recetaCreate):
     id: int
+    ingredientes: list[Ingrediente]
