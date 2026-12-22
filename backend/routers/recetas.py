@@ -40,7 +40,7 @@ def put_receta(id_receta: int,receta: recetaCreate):
 
 @router.delete("/recetas/{id_receta}", response_model=recetaResponse)
 def eliminar_receta(id_receta: int):
-    receta = borrar_receta()
+    receta = borrar_receta(id_receta)
 
     if receta is None:
         raise HTTPException(status_code=404, detail="Receta no encontrada")
